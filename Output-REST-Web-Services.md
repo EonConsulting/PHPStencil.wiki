@@ -17,6 +17,7 @@ Extending this class will give you access to two methods:
 
 The `return_success` method has two parameters. `$messages` and `$more_data`. The second parameter is optional.
 You can pass through any success messages you like for the `$messages` parameter, and then any data you wish to present alongside the response with the `$more_data` parameter. 
+
 Note: Both `$messages` and `$more_data` are arrays.
 
 ## return_error
