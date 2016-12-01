@@ -116,6 +116,17 @@ composer dump-autoload -o
 
 ````
 
+## Migrations
+
+We have included a `dummy_table` in the database for testing purposes. To have access to the migrations, you will need to perform the following commands:
+
+````
+
+php artisan vendor:publish
+php artisan migration
+
+````
+
 ## Testing
 
 Let's see this in action. Go to `routes/web.php` and where it says `return view('welcome');` replace that with 
