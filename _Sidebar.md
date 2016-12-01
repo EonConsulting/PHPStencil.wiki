@@ -1,0 +1,7 @@
+1. [Home](https://github.com/EonConsulting/PHPStencil/wiki)
+2. [Installation](https://github.com/EonConsulting/PHPStencil/wiki/Installation)
+3. [Output](https://github.com/EonConsulting/PHPStencil/wiki/Output)
+    1. [Output Text](https://github.com/EonConsulting/PHPStencil/wiki/Output-Text)
+    2. [Output The GUI](https://github.com/EonConsulting/PHPStencil/wiki/Output-The-GUI)
+    3. [Output REST Web Services](https://github.com/EonConsulting/PHPStencil/wiki/Output-REST-Web-Services)
+4. [The Observer Pattern](https://github.com/EonConsulting/PHPStencil/wiki/The-Observer-Pattern)
