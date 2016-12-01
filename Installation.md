@@ -71,7 +71,7 @@ And enter into it:
 
 ````
 
-"Packages/PHPStencil/src/EONConsulting/phpstencil/functions.php"
+"Packages/PHPStencil/src/Http/helpers.php"
 
 ````
 
@@ -79,7 +79,7 @@ And again, in the components composer.json file:
 
 ````
 
-"src/EONConsulting/phpstencil/functions.php"
+"src/Http/helpers.php"
 
 ````
 
@@ -92,7 +92,7 @@ Open up `config/app.php`. In the `providers` array, enter the following:
 
 ````
 
-EONConsulting\PHPStencil\Providers\PHPStencilServiceProvider::class,
+EONConsulting\PHPStencil\PHPStencilServiceProvider::class,
 
 ````
 
@@ -102,7 +102,7 @@ In the same file, in the `aliases` array, enter:
 
 ````
 
-'PHPStencil' => \EONConsulting\PHPStencil\Facades\PHPStencil::class,
+'PHPStencil' => \EONConsulting\PHPStencil\src\Facades\PHPStencil::class,
 
 ````
 
