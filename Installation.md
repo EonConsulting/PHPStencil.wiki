@@ -106,7 +106,11 @@ In the same file, in the `aliases` array, enter:
 
 ````
 
-## Step 4 - The Finale
+## Step 4 - Tsugi
+
+To be able to use the tsugi, the `APP_URL` in your `env` file needs to be correct. So change it to the URL you are using for your testing environment.
+
+## Step 5 - The Finale
 
 In the command line / terminal, enter the following command in the root of the Laravel project:
 
