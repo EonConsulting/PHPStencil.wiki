@@ -5,3 +5,4 @@
     2. [Output The GUI](https://github.com/EonConsulting/PHPStencil/wiki/Output-The-GUI)
     3. [Output REST Web Services](https://github.com/EonConsulting/PHPStencil/wiki/Output-REST-Web-Services)
 4. [The Observer Pattern](https://github.com/EonConsulting/PHPStencil/wiki/The-Observer-Pattern)
+5. [Configuring Tsugi](https://github.com/EonConsulting/PHPStencil/wiki/Tsugi-Config)
