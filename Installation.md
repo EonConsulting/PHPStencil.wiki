@@ -127,7 +127,7 @@ We have included a `dummy_table` in the database for testing purposes. To have a
 ````
 
 php artisan vendor:publish
-php artisan migration
+php artisan migrate
 
 ````
 
